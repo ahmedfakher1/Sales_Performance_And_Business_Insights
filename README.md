@@ -24,6 +24,8 @@ The dashboard combines key performance indicators with multiple analytical views
 
 The report also includes interactive filters that allow users to explore the data from different business perspectives.
 
+![Dashboard](Dashboard.png)
+
 ---
 
 ## 🎯 Business Objectives
@@ -74,7 +76,7 @@ The dashboard includes a yearly sales trend showing how total sales changed from
 | 2017 | $0.60M |
 | 2018 | $0.72M |
 
-The visualization shows a clear improvement in sales performance toward 2018.
+Sales dipped in 2016, then grew about 57% by 2018.
 
 ---
 
@@ -154,13 +156,13 @@ The dashboard highlights the Top 5 products based on sales.
 
 The displayed products are:
 
-1. Canon Imagerunner 2200 Advanced Copier
+1. Canon imageCLASS 2200 Advanced Copier
 2. Cisco Telepresence System Ex90 Videoconferencing Unit
-3. Gbc Ibmister 500 Manual Proclick Binding System
+3. GBC Ibimaster 500 Manual ProClick Binding System
 4. Ativa V4110Mdd Micro-Cut Shredder
-5. Canon P1060 Personal Laser Copier
+5. Canon PC1060 Personal Laser Copier
 
-The **Canon Imagerunner 2200 Advanced Copier** is the highest-ranked product in the displayed Top 5.
+The **Canon imageCLASS 2200 Advanced Copier** is the highest-ranked product in the displayed Top 5.
 
 ---
 
@@ -187,7 +189,7 @@ The dashboard also includes a **Clear Filters** button that allows users to quic
 
 Sales increased from approximately **$0.48M in 2015** to **$0.72M in 2018**.
 
-This represents a strong improvement in sales performance over the displayed period.
+Measured from the low point in 2016 ($0.46M), sales grew about 57% by 2018.
 
 The dashboard therefore highlights 2018 as the strongest year among the four years shown.
 
@@ -233,7 +235,7 @@ The Consumer segment therefore represents the most significant sales opportunity
 
 The Top 5 Products analysis identifies the products with the highest sales contribution.
 
-The Canon Imagerunner 2200 Advanced Copier is the leading product in the displayed ranking.
+The Canon imageCLASS 2200 Advanced Copier is the leading product in the displayed ranking.
 
 This type of analysis can help businesses identify products that have a significant impact on overall sales.
 
